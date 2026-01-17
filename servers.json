@@ -1,0 +1,28 @@
+[
+  {
+    "id": "server-vanilla",
+    "name": "Survival 1.21.11",
+    "description": "Классическое выживание на новой версии",
+    "version": {
+      "number": "1.21.11",
+      "type": "release"
+    },
+    "serverAddress": "mine.astralpc.kz",
+    "serverPort": 25565,
+    "javaPath": "auto", 
+    "filesUrl": ""
+  },
+  {
+    "id": "server-tech",
+    "name": "Hi-Tech 1.20.1",
+    "description": "сборка с модами",
+    "version": {
+      "number": "1.20.1",
+      "type": "release"
+    },
+    "serverAddress": "mine.astralpc.kz",
+    "serverPort": 25568,
+    "javaPath": "C:\\Program Files\\Java\\jre1.8.0_361\\bin\\java.exe",
+    "filesUrl": "https://myserver.com/files/tech/"
+  }
+]
